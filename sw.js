@@ -1,7 +1,7 @@
 // 電波がなくても開けるように、画面の部品を端末に残しておく。
 // FILES と VERSION は、ビルドのときに vite.config.ts が埋める
-const VERSION = 'f8c108df7cf0'
-const FILES = ["assets/icon-maskable.png","assets/icon.png","assets/index-DHeCq99x.css","assets/index-DNn9t9W2.js","assets/logo.png","assets/mascot-happy.png","assets/mascot-think.png","assets/mascot.png","./","manifest.webmanifest"]
+const VERSION = 'a18f9511a290'
+const FILES = ["assets/icon-maskable.png","assets/icon.png","assets/index-BZoH1qom.js","assets/index-DHeCq99x.css","assets/logo.png","assets/mascot-happy.png","assets/mascot-think.png","assets/mascot.png","./","manifest.webmanifest"]
 const APP = `piyocheck-${VERSION}`
 const FONTS = 'piyocheck-fonts'
 // 読み込み方によって付く情報（Origin など）が違っても、同じファイルとして取り出す
