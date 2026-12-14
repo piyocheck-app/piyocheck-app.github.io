@@ -1,0 +1,16 @@
+{
+  "name": "ピヨチェック｜鑑定お助けアプリ",
+  "short_name": "ピヨチェック",
+  "description": "トレカを鑑定に出すか、そのまま売るか。鑑定料や送料まで入れて損得を計算します。",
+  "lang": "ja",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff9e9",
+  "theme_color": "#ffe893",
+  "icons": [
+    { "src": "assets/icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
